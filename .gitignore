@@ -1,0 +1,4 @@
+.deps/
+.venv-linux/
+.pinned.zip
+__pycache__/
